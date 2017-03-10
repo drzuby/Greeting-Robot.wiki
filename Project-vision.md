@@ -12,7 +12,7 @@ The robot will be used by Department of Computer Science of AGH University of Sc
 
 ## 3. Functional requirements
 
-* Recognizing when the robot is in front of a person
+* Recognizing when a person is in front of the robot
 * Identyfing people based on their face
 * Greeting people by saying their name
 * Autonomous movement, avoiding obstacles
